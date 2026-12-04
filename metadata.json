@@ -1,0 +1,6 @@
+{
+  "name": "Cronograma GM Joinville",
+  "description": "Cronograma interativo de estudos para o concurso da Guarda Municipal de Joinville (SC) com trilha por pesos do edital e links gratuitos oficiais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
